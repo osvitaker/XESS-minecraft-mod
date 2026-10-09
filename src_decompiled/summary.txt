@@ -1,0 +1,9 @@
+Summary for C:\Users\osvit\AppData\Roaming\.minecraft\mods\sulkan-0.5.0-26.3.jar
+Decompiled with CFR 0.152
+
+
+com.sulkan.shaders.graph.GraphSceneCapture
+----------------------------
+
+resize(int int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once

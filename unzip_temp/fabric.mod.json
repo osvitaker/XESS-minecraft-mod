@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "xessmod",
+  "version": "1.0.0",
+  "name": "XeSS for Sulkan",
+  "description": "Integrates Intel XeSS using Vulkan backend for Minecraft with Sulkan.",
+  "authors": ["mazter chof"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/xessmod/icon.png",
+  "environment": "client",
+
+  "entrypoints": {
+    "client": ["com.xessmod.XeSSMod"],
+    "modmenu": ["com.xessmod.config.XeSSModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "*",
+    "java": ">=21"
+  }
+}
